@@ -1,0 +1,34 @@
+# Terraform working directory
+.terraform/
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+
+# Terraform variables and overrides
+terraform.tfvars
+*.auto.tfvars
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform CLI / crash logs
+.terraform.tfstate.lock.info
+crash.log
+crash.*.log
+
+# Provider lock file
+# Keep this file if you want reproducible provider versions.
+# Uncomment the next line if your team does not track it.
+# .terraform.lock.hcl
+
+# Local editor / OS files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+*.swo
+.idea/
+.vscode/
